@@ -10,10 +10,6 @@ Login is performed using your Georgia Tech username and password. Note that when
 * Raspberry Pi gateway to FPAA: rg-fpaa-host.<crnch domain name>
 To run GUI applications remotely, instructions can be found here (uses X11 forwarding): https://uisapp2.iu.edu/confluence-prd/pages/viewpage.action?pageId=280461906
 
-# Process to create a new Ubuntu 18.04 VM and u
-
-
-
 # Process to create a new Ubuntu 18.04 VM and install dependencies
 1. Create a new VDI image with VirtualBox. 10 GB disk size is recommended (with dynamic resizing) and 2 GB are recommended to run the VM.
 2. Install Ubuntu 18.04 from a server instance.
