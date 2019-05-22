@@ -6,8 +6,8 @@
 
 # SSH Information
 Login is performed using your Georgia Tech username and password. Note that when entering in passwords they do not appear as you are typing, but your keystrokes are being recorded. We use PuTTY (https://www.putty.org/).
-* Primary login VM for Rogue's Gallery: rg-login.crnch.gatech.edu
-* Raspberry Pi gateway to FPAA: rg-fpaa-host.crnch.gatech.edu
+* Login to the Rogues Gallery gateway machine: rg-login.<crnch domain name> 
+* Raspberry Pi gateway to FPAA: rg-fpaa-host.<crnch domain name>
 To run GUI applications remotely, instructions can be found here (uses X11 forwarding): https://uisapp2.iu.edu/confluence-prd/pages/viewpage.action?pageId=280461906
 
 # Process to update to Ubuntu 18.04 and Scilab v6.0.2
