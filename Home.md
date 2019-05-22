@@ -10,13 +10,23 @@ Login is performed using your Georgia Tech username and password. Note that when
 * Raspberry Pi gateway to FPAA: rg-fpaa-host.<crnch domain name>
 To run GUI applications remotely, instructions can be found here (uses X11 forwarding): https://uisapp2.iu.edu/confluence-prd/pages/viewpage.action?pageId=280461906
 
-# Process to update to Ubuntu 18.04 and Scilab v6.0.2
+# Process to create a new Ubuntu 18.04 VM and u
+
+
+#Process to update to Ubuntu 18.04 and Scilab v6.0.2
 1. Installed 18.04 LTS and used `sudo apt install ubuntu-gnome-desktop` in order to get a GUI
-2. Installed the following packages with `sudo apt install`: gcc, build-essential, default-jdk, libcanberra-gtk-module, libcanberra-gtk3-module.
+2. Installed the following packages with `sudo apt install build-essential, default-jdk, libcanberra-gtk-module, libcanberra-gtk3-module`
 4. Install Python 3 and pip3 (if not included) with `sudo apt install python3-pip`. Once complete install Python modules: paramiko and scp using `pip3 install paramiko` and `pip3 install scp`
 5. Installed Scilab v6.0.2 by downloading it directly from the Scilab website (https://www.scilab.org/download/6.0.2) and installed like other tar.gz files in the home folder.
 6. Clone the woodjamesdee/rasp30 repository into the home folder.
 7. Launch the RASP Tools by navigating to /rasp30/scilab_config and launching startup (./startup).
+
+# Process to create a new Ubuntu 18.04 VM and install dependencies
+1. Create a new VDI image with VirtualBox. 10 GB disk size is recommended (with dynamic resizing) and 2 GB are recommended to run the VM.
+2. Install Ubuntu 18.04 from a server instance.
+3. Install the ubuntu GUI desktop `sudo apt install ubuntu-gnome-desktop`
+4. Install dependencies for Scilab and RASP `sudo apt install build-essential default-jdk libcanberra-gtk-module libcanberra-gtk3-module`
+
 
 # Changes made to the rasp30 repository
 0. Create a clone of the original rasp30 repo and linked the RASP tools to the new one (woodjamesdee/rasp30).
