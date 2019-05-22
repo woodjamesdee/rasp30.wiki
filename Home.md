@@ -14,9 +14,6 @@ To run GUI applications remotely, instructions can be found here (uses X11 forwa
 
 
 
-6. 
-7. Launch the RASP Tools by navigating to /rasp30/scilab_config and launching startup (./startup).
-
 # Process to create a new Ubuntu 18.04 VM and install dependencies
 1. Create a new VDI image with VirtualBox. 10 GB disk size is recommended (with dynamic resizing) and 2 GB are recommended to run the VM.
 2. Install Ubuntu 18.04 from a server instance.
@@ -26,7 +23,11 @@ To run GUI applications remotely, instructions can be found here (uses X11 forwa
 # Install Scilab 5.5.2 and the rasp repo
 1. From a terminal download Scilab into your home directory. `wget https://www.scilab.org/download/5.5.2/scilab-5.5.2.bin.linux-x86_64.tar.gz`
 2. Untar Scilab into your home directory `tar xvzf scilab-5.5.2.bin.linux-x86_64.tar.gz`
-3. Clone the forkeed rasp30 repository `
+3. Clone the forkeed rasp30 repository `git clone https://github.com/woodjamesdee/rasp30.git`
+4. Check out the 5.5.2 branch `git checkout -b 5.5.2 remotes/origin/stable_5.5.2`
+
+# Test the updated RASP tools and examples
+1. Navigate to /rasp30/scilab_config and launch startup `./startup`
 
 
 # Changes made to the rasp30 repository
