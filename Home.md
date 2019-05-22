@@ -13,19 +13,20 @@ To run GUI applications remotely, instructions can be found here (uses X11 forwa
 # Process to create a new Ubuntu 18.04 VM and u
 
 
-#Process to update to Ubuntu 18.04 and Scilab v6.0.2
-1. Installed 18.04 LTS and used `sudo apt install ubuntu-gnome-desktop` in order to get a GUI
-2. Installed the following packages with `sudo apt install build-essential, default-jdk, libcanberra-gtk-module, libcanberra-gtk3-module`
-4. Install Python 3 and pip3 (if not included) with `sudo apt install python3-pip`. Once complete install Python modules: paramiko and scp using `pip3 install paramiko` and `pip3 install scp`
-5. Installed Scilab v6.0.2 by downloading it directly from the Scilab website (https://www.scilab.org/download/6.0.2) and installed like other tar.gz files in the home folder.
-6. Clone the woodjamesdee/rasp30 repository into the home folder.
+
+6. 
 7. Launch the RASP Tools by navigating to /rasp30/scilab_config and launching startup (./startup).
 
 # Process to create a new Ubuntu 18.04 VM and install dependencies
 1. Create a new VDI image with VirtualBox. 10 GB disk size is recommended (with dynamic resizing) and 2 GB are recommended to run the VM.
 2. Install Ubuntu 18.04 from a server instance.
 3. Install the ubuntu GUI desktop `sudo apt install ubuntu-gnome-desktop`
-4. Install dependencies for Scilab and RASP `sudo apt install build-essential default-jdk libcanberra-gtk-module libcanberra-gtk3-module`
+4. Install dependencies for Scilab and RASP `sudo apt install build-essential default-jdk libcanberra-gtk-module libcanberra-gtk3-module` (The last two may only be needed for 6.0.2 installation).
+
+# Install Scilab 5.5.2 and the rasp repo
+1. From a terminal download Scilab into your home directory. `wget https://www.scilab.org/download/5.5.2/scilab-5.5.2.bin.linux-x86_64.tar.gz`
+2. Untar Scilab into your home directory `tar xvzf scilab-5.5.2.bin.linux-x86_64.tar.gz`
+3. Clone the forkeed rasp30 repository `
 
 
 # Changes made to the rasp30 repository
