@@ -22,6 +22,10 @@ To run GUI applications remotely, instructions can be found here (uses X11 forwa
 3. Clone the forkeed rasp30 repository `git clone https://github.com/woodjamesdee/rasp30.git`
 4. Check out the 5.5.2 branch `git checkout -b 5.5.2 remotes/origin/stable_5.5.2`
 
+# Clone the updated RASP tools (this repo) and then update some of the included toolkits like VTR
+1. Clone this forked rasp30 repo at <TBD>
+2. Underneath this repo, there is a folder called vtr_release. We needed to recompile the libvpr and vpr folder contents to get 64-bit versions of these tools. The version included is 6.0.0, which is not easily available online.
+
 # Test the updated RASP tools and examples
 1. Navigate to /rasp30/scilab_config and launch startup `./startup`
 
