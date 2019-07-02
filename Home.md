@@ -20,6 +20,14 @@ To run GUI applications remotely, instructions can be found here (uses X11 forwa
 # Install Scilab 5.5.2 and the rasp repo
 1. From a terminal download Scilab into your home directory. `wget https://www.scilab.org/download/5.5.2/scilab-5.5.2.bin.linux-x86_64.tar.gz`
 2. Untar Scilab into your home directory `tar xvzf scilab-5.5.2.bin.linux-x86_64.tar.gz`
+3. Test that scilab works in headless mode
+```
+#Disable TCL GUI
+export SCI_DISABLE_TK=1
+#Disable Java GUI
+export SCI_JAVA_ENABLE_HEADLESS=1
+~/scilab-5.5.2/bin/scilab-cli
+```
 3. Clone the forkeed rasp30 repository `git clone https://github.com/woodjamesdee/rasp30.git`
 4. Check out the 5.5.2 branch `git checkout -b 5.5.2 remotes/origin/stable_5.5.2`
 
@@ -29,6 +37,7 @@ To run GUI applications remotely, instructions can be found here (uses X11 forwa
 
 # Test the updated RASP tools and examples
 1. Navigate to /rasp30/scilab_config and launch startup `./startup`
+
 
 
 # Changes made to the rasp30 repository
