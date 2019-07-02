@@ -15,6 +15,7 @@ To run GUI applications remotely, instructions can be found here (uses X11 forwa
 2. Install Ubuntu 18.04 from a server instance.
 3. Install the ubuntu GUI desktop `sudo apt install ubuntu-gnome-desktop`
 4. Install dependencies for Scilab and RASP `sudo apt install build-essential default-jdk libcanberra-gtk-module libcanberra-gtk3-module` (The last two may only be needed for 6.0.2 installation).
+5. Install programming dependencies for the RASP toolchain: `sudo apt install binutils-msp430 msp430mcu`
 
 # Install Scilab 5.5.2 and the rasp repo
 1. From a terminal download Scilab into your home directory. `wget https://www.scilab.org/download/5.5.2/scilab-5.5.2.bin.linux-x86_64.tar.gz`
