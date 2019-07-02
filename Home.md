@@ -1,3 +1,8 @@
+_Last updated: 07/02/2019_
+
+# READ THIS!
+Currently we have tested that the 5.5.2 tools work with the original rasp repository on an Ubuntu 18.04 VM (VirtualBox). You will need to recompile VTR and install dependencies, but the On-Chip examples seem to work and compile through correctly.  
+
 # Important Links
 * Original (Dr. Hasler's) rasp30 repository: https://github.com/jhasler/rasp30
 * Our public rasp30 repository (contains the latest release of RASP tools): https://github.com/woodjamesdee/rasp30/tree/master
@@ -28,8 +33,8 @@ export SCI_DISABLE_TK=1
 export SCI_JAVA_ENABLE_HEADLESS=1
 ~/scilab-5.5.2/bin/scilab-cli
 ```
-3. Clone the forkeed rasp30 repository `git clone https://github.com/woodjamesdee/rasp30.git`
-4. Check out the 5.5.2 branch `git checkout -b 5.5.2 remotes/origin/stable_5.5.2`
+4. Clone the forked rasp30 repository `git clone https://github.com/woodjamesdee/rasp30.git`
+5. Check out the 5.5.2 branch `git checkout -b 5.5.2 remotes/origin/stable_5.5.2`
 
 # Clone the updated RASP tools (this repo) and then update some of the included toolkits like VTR
 1. Clone this forked rasp30 repo at <TBD>
